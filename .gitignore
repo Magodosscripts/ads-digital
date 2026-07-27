@@ -1,0 +1,9 @@
+.vercel
+node_modules
+dist
+
+# Segredos — nunca versionar
+.env
+.env.local
+.env.*.local
+scripts/.env
